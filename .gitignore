@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Expo
+.expo/
+.expo-shared/
+
+# Testing
+/coverage
+
+# Production
+/build
+
+# Misc
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase config - SENSITIVE DATA
+src/config/firebaseConfig.js
+src/config/firebaseConfig.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Native
+android/
+ios/
+
+# Cache
+.cache/
